@@ -1,488 +1,502 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg width="900px" height="300px" viewBox="0 0 900 300" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-    <!-- Generator: Sketch 51 (57462) - http://www.bohemiancoding.com/sketch -->
-    <title>Colemak-SE</title>
-    <desc>Created with Sketch.</desc>
-    <defs></defs>
-    <g id="Colemak-SE" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
-        <g id="Group-Copy-41" transform="translate(92.000000, 242.000000)" fill="#D8D8D8" fill-opacity="0.25" fill-rule="nonzero" stroke="#000000">
-            <rect id="Key" x="0.5" y="0.5" width="55" height="55" rx="14"></rect>
-        </g>
-        <g id="Group-Copy-43" transform="translate(102.000000, 242.000000)">
-            <rect id="Key" stroke="#000000" fill-opacity="0.25" fill="#D8D8D8" fill-rule="nonzero" x="590.5" y="0.5" width="55" height="55" rx="14"></rect>
-            <text id="Cmd" font-family="Input-Regular, Input" font-size="18" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                <tspan x="603.796364" y="27"></tspan>
-                <tspan x="600" y="43.0910339">Cmd</tspan>
-            </text>
-            <text id="Cmd" font-family="Input-Regular, Input" font-size="18" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                <tspan x="3.79636364" y="27"></tspan>
-                <tspan x="0" y="43.0910339">Cmd</tspan>
-            </text>
-        </g>
-        <g id="Group-Copy-45" transform="translate(602.000000, 242.000000)">
-            <rect id="Key" stroke="#000000" fill-opacity="0.25" fill="#D8D8D8" fill-rule="nonzero" x="0.5" y="0.5" width="85" height="55" rx="14"></rect>
-            <text id="Alt" font-family="Input-Regular, Input" font-size="18" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                <tspan x="11.7963636" y="27"></tspan>
-                <tspan x="8" y="43.0910339">Alt</tspan>
-            </text>
-        </g>
-        <g id="Group-Copy-46" transform="translate(152.000000, 242.000000)">
-            <rect id="Key" stroke="#000000" fill-opacity="0.25" fill="#D8D8D8" fill-rule="nonzero" x="0.5" y="0.5" width="85" height="55" rx="14"></rect>
-            <text id="Alt" font-family="Input-Regular, Input" font-size="18" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                <tspan x="12.7963636" y="27"></tspan>
-                <tspan x="9" y="43.0910339">Alt</tspan>
-            </text>
-        </g>
-        <g id="Group-Copy-47" transform="translate(242.000000, 242.000000)">
-            <rect id="Key" stroke="#000000" fill-opacity="0.25" fill="#D8D8D8" fill-rule="nonzero" x="0.5" y="0.5" width="355" height="55" rx="14"></rect>
-            <text id="Spacebar" font-family="Input-Regular, Input" font-size="18" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                <tspan x="13.7963636" y="27"></tspan>
-                <tspan x="10" y="43.0910339">Spacebar</tspan>
-            </text>
-        </g>
-        <g id="Group-Copy-44" transform="translate(752.000000, 242.000000)" fill="#D8D8D8" fill-opacity="0.25" fill-rule="nonzero" stroke="#000000">
-            <rect id="Key" x="0.5" y="0.5" width="55" height="55" rx="14"></rect>
-        </g>
-        <g id="Group-Copy-42" transform="translate(2.000000, 242.000000)">
-            <rect id="Key" stroke="#000000" fill-opacity="0.25" fill="#D8D8D8" fill-rule="nonzero" x="0.5" y="0.5" width="85" height="55" rx="14"></rect>
-            <text id="Ctrl" font-family="Input-Regular, Input" font-size="18" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                <tspan x="13.7963636" y="27"></tspan>
-                <tspan x="10" y="43.0910339">Ctrl</tspan>
-            </text>
-        </g>
-        <g id="Group-Copy-48" transform="translate(812.000000, 242.000000)">
-            <rect id="Key" stroke="#000000" fill-opacity="0.25" fill="#D8D8D8" fill-rule="nonzero" x="0.5" y="0.5" width="85" height="55" rx="14"></rect>
-            <text id="Ctrl" font-family="Input-Regular, Input" font-size="18" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                <tspan x="13.7963636" y="27"></tspan>
-                <tspan x="10" y="43.0910339">Ctrl</tspan>
-            </text>
-        </g>
-        <g id="BOT-ROW" transform="translate(2.000000, 182.000000)">
-            <g id="Group-Copy-28" transform="translate(135.000000, 0.000000)">
-                <rect id="Key" stroke="#000000" fill-rule="nonzero" x="0.5" y="0.5" width="55" height="55" rx="14"></rect>
-                <text id="Z" font-family="Input-Regular, Input" font-size="18" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                    <tspan x="13.7963636" y="27"></tspan>
-                    <tspan x="10" y="43.0910339">Z</tspan>
-                </text>
-            </g>
-            <g id="Group-Copy-30" transform="translate(195.000000, 0.000000)">
-                <rect id="Key" stroke="#000000" fill-rule="nonzero" x="0.5" y="0.5" width="55" height="55" rx="14"></rect>
-                <text id="X" font-family="Input-Regular, Input" font-size="18" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                    <tspan x="13.7963636" y="27"></tspan>
-                    <tspan x="10" y="43.0910339">X</tspan>
-                </text>
-            </g>
-            <g id="Group-Copy-31" transform="translate(255.000000, 0.000000)">
-                <rect id="Key" stroke="#000000" fill-rule="nonzero" x="0.5" y="0.5" width="55" height="55" rx="14"></rect>
-                <text id="C" font-family="Input-Regular, Input" font-size="18" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                    <tspan x="13.7963636" y="27"></tspan>
-                    <tspan x="10" y="43.0910339">C</tspan>
-                </text>
-            </g>
-            <g id="Group-Copy-32" transform="translate(315.000000, 0.000000)">
-                <rect id="Key" stroke="#000000" fill-rule="nonzero" x="0.5" y="0.5" width="55" height="55" rx="14"></rect>
-                <text id="V" font-family="Input-Regular, Input" font-size="18" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                    <tspan x="13.7963636" y="27"></tspan>
-                    <tspan x="10" y="43.0910339">V</tspan>
-                </text>
-            </g>
-            <g id="Group-Copy-33" transform="translate(375.000000, 0.000000)">
-                <rect id="Key" stroke="#000000" fill-rule="nonzero" x="0.5" y="0.5" width="55" height="55" rx="14"></rect>
-                <text id="B" font-family="Input-Regular, Input" font-size="18" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                    <tspan x="13.7963636" y="27"></tspan>
-                    <tspan x="10" y="43.0910339">B</tspan>
-                </text>
-            </g>
-            <g id="Group-Copy-34" transform="translate(435.000000, 0.000000)">
-                <rect id="Key" stroke="#000000" fill-rule="nonzero" x="0.5" y="0.5" width="55" height="55" rx="14"></rect>
-                <text id="K" font-family="Input-Regular, Input" font-size="18" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                    <tspan x="13.7963636" y="27"></tspan>
-                    <tspan x="10" y="43.0910339">K</tspan>
-                </text>
-            </g>
-            <g id="Group-Copy-35" transform="translate(495.000000, 0.000000)">
-                <rect id="Key" stroke="#000000" fill-rule="nonzero" x="0.5" y="0.5" width="55" height="55" rx="14"></rect>
-                <text id="M" font-family="Input-Regular, Input" font-size="18" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                    <tspan x="13.7963636" y="27"></tspan>
-                    <tspan x="10" y="43.0910339">M</tspan>
-                </text>
-            </g>
-            <g id="Group-Copy-36" transform="translate(555.000000, 0.000000)">
-                <rect id="Key" stroke="#000000" fill-rule="nonzero" x="0.5" y="0.5" width="55" height="55" rx="14"></rect>
-                <text id=";-," font-family="Input-Regular, Input" font-size="18" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                    <tspan x="10" y="27">  </tspan>
-                    <tspan x="33.1106313" y="27" font-family="Input-Italic, Input" font-style="italic">;</tspan>
-                    <tspan x="49.1495833" y="32.9089661"></tspan>
-                    <tspan x="10" y="49">,</tspan>
-                </text>
-            </g>
-            <g id="Group-Copy-37" transform="translate(615.000000, 0.000000)">
-                <rect id="Key" stroke="#000000" fill-rule="nonzero" x="0.5" y="0.5" width="55" height="55" rx="14"></rect>
-                <text id=":-." font-family="Input-Regular, Input" font-size="18" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                    <tspan x="10" y="27">  </tspan>
-                    <tspan x="33.1106313" y="27" font-family="Input-Italic, Input" font-style="italic">:</tspan>
-                    <tspan x="49.1495833" y="32.9089661"></tspan>
-                    <tspan x="10" y="49">.</tspan>
-                </text>
-            </g>
-            <g id="Group-Copy-38" transform="translate(675.000000, 0.000000)">
-                <rect id="Key" stroke="#000000" fill-rule="nonzero" x="0.5" y="0.5" width="55" height="55" rx="14"></rect>
-                <text id="_--" font-family="Input-Regular, Input" font-size="18" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                    <tspan x="10" y="27">  </tspan>
-                    <tspan x="33.1106313" y="27" font-family="Input-Italic, Input" font-style="italic">_</tspan>
-                    <tspan x="49.1495833" y="32.9089661"></tspan>
-                    <tspan x="10" y="49">-</tspan>
-                </text>
-            </g>
-            <g id="Group-Copy-39" transform="translate(735.000000, 0.000000)">
-                <rect id="Key" stroke="#000000" fill-opacity="0.25" fill="#D8D8D8" fill-rule="nonzero" x="0.5" y="0.5" width="160" height="55" rx="14"></rect>
-                <text id="Shift" font-family="Input-Regular, Input" font-size="18" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                    <tspan x="13.7963636" y="27"></tspan>
-                    <tspan x="10" y="43.0910339">Shift</tspan>
-                </text>
-            </g>
-            <g id="Group-Copy-29" transform="translate(75.000000, 0.000000)">
-                <rect id="Key" stroke="#000000" fill-rule="nonzero" x="0.5" y="0.5" width="55" height="55" rx="14"></rect>
-                <text id="&gt;-&lt;" font-family="Input-Regular, Input" font-size="18" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                    <tspan x="10" y="27">  </tspan>
-                    <tspan x="33.1106313" y="27" font-family="Input-Italic, Input" font-style="italic">&gt;</tspan>
-                    <tspan x="49.1495833" y="32.9089661"></tspan>
-                    <tspan x="10" y="49">&lt;</tspan>
-                </text>
-            </g>
-            <g id="Group-Copy-40">
-                <rect id="Key" stroke="#000000" fill-opacity="0.25" fill="#D8D8D8" fill-rule="nonzero" x="0.5" y="0.5" width="70" height="55" rx="14"></rect>
-                <text id="Sft" font-family="Input-Regular, Input" font-size="18" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                    <tspan x="11.7963636" y="27"></tspan>
-                    <tspan x="8" y="43.0910339">Sft</tspan>
-                </text>
-            </g>
-        </g>
-        <g id="HOME-ROW" transform="translate(2.000000, 62.000000)">
-            <g id="Group-Copy-14" transform="translate(105.000000, 60.000000)">
-                <rect id="Key" stroke="#000000" fill-rule="nonzero" x="0.5" y="0.5" width="55" height="55" rx="14"></rect>
-                <text id="A" font-family="Input-Regular, Input" font-size="18" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                    <tspan x="13.7963636" y="27"></tspan>
-                    <tspan x="10" y="43.0910339">A</tspan>
-                </text>
-            </g>
-            <g id="Group-Copy-25" transform="translate(0.000000, 60.000000)">
-                <rect id="Key" stroke="#000000" fill-opacity="0.25" fill="#D8D8D8" fill-rule="nonzero" x="0.5" y="0.5" width="100" height="55" rx="14"></rect>
-                <text id="Caps" font-family="ArialUnicodeMS, Arial Unicode MS" font-size="18" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                    <tspan x="11.7963636" y="26"></tspan>
-                    <tspan x="8" y="43.0910339" font-family="Input-Regular, Input">Caps</tspan>
-                </text>
-            </g>
-            <g id="Group-Copy-15" transform="translate(165.000000, 60.000000)">
-                <rect id="Key" stroke="#000000" fill-rule="nonzero" x="0.5" y="0.5" width="55" height="55" rx="14"></rect>
-                <text id="R" font-family="Input-Regular, Input" font-size="18" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                    <tspan x="13.7963636" y="27"></tspan>
-                    <tspan x="10" y="43.0910339">R</tspan>
-                </text>
-            </g>
-            <g id="Group-Copy-16" transform="translate(225.000000, 60.000000)">
-                <rect id="Key" stroke="#000000" fill-rule="nonzero" x="0.5" y="0.5" width="55" height="55" rx="14"></rect>
-                <text id="S" font-family="Input-Regular, Input" font-size="18" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                    <tspan x="13.7963636" y="27"></tspan>
-                    <tspan x="10" y="43.0910339">S</tspan>
-                </text>
-            </g>
-            <g id="Group-Copy-17" transform="translate(285.000000, 60.000000)">
-                <rect id="Key" stroke="#000000" fill-rule="nonzero" x="0.5" y="0.5" width="55" height="55" rx="14"></rect>
-                <text id="T" font-family="Input-Regular, Input" font-size="18" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                    <tspan x="13.7963636" y="27"></tspan>
-                    <tspan x="10" y="43.0910339">T</tspan>
-                </text>
-            </g>
-            <g id="Group-Copy-18" transform="translate(345.000000, 60.000000)">
-                <rect id="Key" stroke="#000000" fill-rule="nonzero" x="0.5" y="0.5" width="55" height="55" rx="14"></rect>
-                <text id="D" font-family="Input-Regular, Input" font-size="18" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                    <tspan x="13.7963636" y="27"></tspan>
-                    <tspan x="10" y="43.0910339">D</tspan>
-                </text>
-            </g>
-            <g id="Group-Copy-19" transform="translate(405.000000, 60.000000)">
-                <rect id="Key" stroke="#000000" fill-rule="nonzero" x="0.5" y="0.5" width="55" height="55" rx="14"></rect>
-                <text id="H" font-family="Input-Regular, Input" font-size="18" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                    <tspan x="13.7963636" y="27"></tspan>
-                    <tspan x="10" y="43.0910339">H</tspan>
-                </text>
-            </g>
-            <g id="Group-Copy-20" transform="translate(465.000000, 60.000000)">
-                <rect id="Key" stroke="#000000" fill-rule="nonzero" x="0.5" y="0.5" width="55" height="55" rx="14"></rect>
-                <text id="N" font-family="Input-Regular, Input" font-size="18" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                    <tspan x="13.7963636" y="27"></tspan>
-                    <tspan x="10" y="43.0910339">N</tspan>
-                </text>
-            </g>
-            <g id="Group-Copy-21" transform="translate(525.000000, 60.000000)">
-                <rect id="Key" stroke="#000000" fill-rule="nonzero" x="0.5" y="0.5" width="55" height="55" rx="14"></rect>
-                <text id="E" font-family="Input-Regular, Input" font-size="18" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                    <tspan x="13.7963636" y="27"></tspan>
-                    <tspan x="10" y="43.0910339">E</tspan>
-                </text>
-            </g>
-            <g id="Group-Copy-22" transform="translate(585.000000, 60.000000)">
-                <rect id="Key" stroke="#000000" fill-rule="nonzero" x="0.5" y="0.5" width="55" height="55" rx="14"></rect>
-                <text id="I" font-family="Input-Regular, Input" font-size="18" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                    <tspan x="13.7963636" y="27"></tspan>
-                    <tspan x="10" y="43.0910339">I</tspan>
-                </text>
-            </g>
-            <g id="Group-Copy-23" transform="translate(645.000000, 60.000000)">
-                <rect id="Key" stroke="#000000" fill-rule="nonzero" x="0.5" y="0.5" width="55" height="55" rx="14"></rect>
-                <text id="O" font-family="Input-Regular, Input" font-size="18" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                    <tspan x="13.7963636" y="27"></tspan>
-                    <tspan x="10" y="43.0910339">O</tspan>
-                </text>
-            </g>
-            <g id="Group-Copy-24" transform="translate(705.000000, 60.000000)">
-                <rect id="Key" stroke="#000000" fill-rule="nonzero" x="0.5" y="0.5" width="55" height="55" rx="14"></rect>
-                <text id="Ä" font-family="Input-Regular, Input" font-size="18" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                    <tspan x="13.7963636" y="27"></tspan>
-                    <tspan x="10" y="43.0910339">Ä</tspan>
-                </text>
-            </g>
-            <g id="Group-Copy-26" transform="translate(765.000000, 60.000000)">
-                <rect id="Key" stroke="#000000" fill-rule="nonzero" x="0.5" y="0.5" width="55" height="55" rx="14"></rect>
-                <text id="*-‘" font-family="Input-Regular, Input" font-size="18" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                    <tspan x="10" y="27">  </tspan>
-                    <tspan x="33.1106313" y="27" font-family="Input-Italic, Input" font-style="italic">*</tspan>
-                    <tspan x="49.1495833" y="32.9089661"></tspan>
-                    <tspan x="10" y="49">‘</tspan>
-                </text>
-            </g>
-            <g id="Group-Copy-27" transform="translate(825.000000, 0.000000)">
-                <rect id="Key" stroke="#000000" fill-opacity="0.25" fill="#D8D8D8" fill-rule="nonzero" x="0.5" y="0.5" width="70" height="115" rx="14"></rect>
-                <text id="Cr" font-family="Input-Regular, Input" font-size="18" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                    <tspan x="10" y="87"> </tspan>
-                    <tspan x="10" y="109">Cr</tspan>
-                </text>
-                <text id="⏎" font-family="HiraginoSans-W3, Hiragino Sans" font-size="24" font-weight="300" line-spacing="22" letter-spacing="0.4398148" fill="#000000">
-                    <tspan x="39" y="29">⏎</tspan>
-                </text>
-            </g>
-        </g>
-        <g id="TOP-ROW" transform="translate(2.000000, 62.000000)">
-            <g id="Group-Copy" transform="translate(90.000000, 0.000000)">
-                <rect id="Key" stroke="#000000" fill-rule="nonzero" x="0.5" y="0.5" width="55" height="55" rx="14"></rect>
-                <text id="Q" font-family="Input-Regular, Input" font-size="18" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                    <tspan x="13.7963636" y="27"></tspan>
-                    <tspan x="10" y="43.0910339">Q</tspan>
-                </text>
-            </g>
-            <g id="Group-Copy-13">
-                <rect id="Key" stroke="#000000" fill-opacity="0.25" fill="#D8D8D8" fill-rule="nonzero" x="0.5" y="0.5" width="85" height="55" rx="14"></rect>
-                <text id="Tab" font-family="ArialUnicodeMS, Arial Unicode MS" font-size="18" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                    <tspan x="11.7963636" y="26"></tspan>
-                    <tspan x="8" y="43.0910339" font-family="Input-Regular, Input">Tab</tspan>
-                </text>
-            </g>
-            <g id="Group-Copy-2" transform="translate(150.000000, 0.000000)">
-                <rect id="Key" stroke="#000000" fill-rule="nonzero" x="0.5" y="0.5" width="55" height="55" rx="14"></rect>
-                <text id="W" font-family="Input-Regular, Input" font-size="18" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                    <tspan x="13.7963636" y="27"></tspan>
-                    <tspan x="10" y="43.0910339">W</tspan>
-                </text>
-            </g>
-            <g id="Group-Copy-3" transform="translate(210.000000, 0.000000)">
-                <rect id="Key" stroke="#000000" fill-rule="nonzero" x="0.5" y="0.5" width="55" height="55" rx="14"></rect>
-                <text id="F" font-family="Input-Regular, Input" font-size="18" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                    <tspan x="13.7963636" y="27"></tspan>
-                    <tspan x="10" y="43.0910339">F</tspan>
-                </text>
-            </g>
-            <g id="Group-Copy-4" transform="translate(270.000000, 0.000000)">
-                <rect id="Key" stroke="#000000" fill-rule="nonzero" x="0.5" y="0.5" width="55" height="55" rx="14"></rect>
-                <text id="P" font-family="Input-Regular, Input" font-size="18" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                    <tspan x="13.7963636" y="27"></tspan>
-                    <tspan x="10" y="43.0910339">P</tspan>
-                </text>
-            </g>
-            <g id="Group-Copy-5" transform="translate(330.000000, 0.000000)">
-                <rect id="Key" stroke="#000000" fill-rule="nonzero" x="0.5" y="0.5" width="55" height="55" rx="14"></rect>
-                <text id="G" font-family="Input-Regular, Input" font-size="18" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                    <tspan x="13.7963636" y="27"></tspan>
-                    <tspan x="10" y="43.0910339">G</tspan>
-                </text>
-            </g>
-            <g id="Group-Copy-6" transform="translate(390.000000, 0.000000)">
-                <rect id="Key" stroke="#000000" fill-rule="nonzero" x="0.5" y="0.5" width="55" height="55" rx="14"></rect>
-                <text id="J" font-family="Input-Regular, Input" font-size="18" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                    <tspan x="13.7963636" y="27"></tspan>
-                    <tspan x="10" y="43.0910339">J</tspan>
-                </text>
-            </g>
-            <g id="Group-Copy-7" transform="translate(450.000000, 0.000000)">
-                <rect id="Key" stroke="#000000" fill-rule="nonzero" x="0.5" y="0.5" width="55" height="55" rx="14"></rect>
-                <text id="L" font-family="Input-Regular, Input" font-size="18" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                    <tspan x="13.7963636" y="27"></tspan>
-                    <tspan x="10" y="43.0910339">L</tspan>
-                </text>
-            </g>
-            <g id="Group-Copy-8" transform="translate(510.000000, 0.000000)">
-                <rect id="Key" stroke="#000000" fill-rule="nonzero" x="0.5" y="0.5" width="55" height="55" rx="14"></rect>
-                <text id="U" font-family="Input-Regular, Input" font-size="18" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                    <tspan x="13.7963636" y="27"></tspan>
-                    <tspan x="10" y="43.0910339">U</tspan>
-                </text>
-            </g>
-            <g id="Group-Copy-9" transform="translate(570.000000, 0.000000)">
-                <rect id="Key" stroke="#000000" fill-rule="nonzero" x="0.5" y="0.5" width="55" height="55" rx="14"></rect>
-                <text id="Y" font-family="Input-Regular, Input" font-size="18" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                    <tspan x="13.7963636" y="27"></tspan>
-                    <tspan x="10" y="43.0910339">Y</tspan>
-                </text>
-            </g>
-            <g id="Group-Copy-10" transform="translate(630.000000, 0.000000)">
-                <rect id="Key" stroke="#000000" fill-rule="nonzero" x="0.5" y="0.5" width="55" height="55" rx="14"></rect>
-                <text id="Ö" font-family="Input-Regular, Input" font-size="18" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                    <tspan x="13.7963636" y="27"></tspan>
-                    <tspan x="10" y="43.0910339">Ö</tspan>
-                </text>
-            </g>
-            <g id="Group-Copy-11" transform="translate(690.000000, 0.000000)">
-                <rect id="Key" stroke="#000000" fill-rule="nonzero" x="0.5" y="0.5" width="55" height="55" rx="14"></rect>
-                <text id="Å" font-family="Input-Regular, Input" font-size="18" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                    <tspan x="13.7963636" y="27"></tspan>
-                    <tspan x="10" y="43.0910339">Å</tspan>
-                </text>
-            </g>
-            <g id="Group-Copy-12" transform="translate(750.000000, 0.000000)">
-                <rect id="Key" stroke="#000000" fill-rule="nonzero" x="0.5" y="0.5" width="55" height="55" rx="14"></rect>
-                <text id="^-¨-~" font-family="Input-Regular, Input" font-size="18" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                    <tspan x="10" y="27">  </tspan>
-                    <tspan x="33.1106313" y="27" font-family="Input-Italic, Input" font-style="italic">^</tspan>
-                    <tspan x="49.1495833" y="32.9089661"></tspan>
-                    <tspan x="10" y="49">¨ </tspan>
-                    <tspan x="33.5688131" y="49" fill-opacity="0.5">~</tspan>
-                </text>
-            </g>
-        </g>
-        <g id="NR-ROW" transform="translate(2.000000, 2.000000)">
-            <g id="Group" transform="translate(60.000000, 0.000000)">
-                <rect id="Key" stroke="#000000" fill-rule="nonzero" x="0.5" y="0.5" width="55" height="55" rx="14"></rect>
-                <text id="!-1-‽" font-family="Input-Italic, Input" font-size="18" font-style="italic" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                    <tspan x="10" y="25">  !</tspan>
-                    <tspan x="49.6077651" y="28.9089661" font-family="Input-Regular, Input"></tspan>
-                    <tspan x="10.4581818" y="47" font-family="Input-Regular, Input">1 </tspan>
-                    <tspan x="26.8458195" y="47.9011536" font-family="Monaco" fill-opacity="0.5">‽</tspan>
-                </text>
-            </g>
-            <g id="Group-14">
-                <rect id="Key" stroke="#000000" fill-rule="nonzero" x="0.5" y="0.5" width="55" height="55" rx="14"></rect>
-                <text id="°-§-¶" font-family="Input-Italic, Input" font-size="18" font-style="italic" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                    <tspan x="10" y="27">  °</tspan>
-                    <tspan x="49.6077651" y="32.9089661" font-family="Input-Regular, Input"></tspan>
-                    <tspan x="10.4581818" y="49" font-family="Input-Regular, Input">§ </tspan>
-                    <tspan x="34.0269949" y="49" font-family="Input-Regular, Input" fill-opacity="0.5">¶</tspan>
-                </text>
-            </g>
-            <g id="Group-2" transform="translate(120.000000, 0.000000)">
-                <rect id="Key-Copy" stroke="#000000" fill-rule="nonzero" x="0.5" y="0.5" width="55" height="55" rx="14"></rect>
-                <text id="“-2-@" font-family="Input-Italic, Input" font-size="18" font-style="italic" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                    <tspan x="10" y="27">  “</tspan>
-                    <tspan x="49.6077651" y="32.9089661" font-family="Input-Regular, Input"></tspan>
-                    <tspan x="10.4581818" y="49" font-family="Input-Regular, Input">2 </tspan>
-                    <tspan x="34.0269949" y="49" font-family="Input-Regular, Input" fill-opacity="0.5">@</tspan>
-                </text>
-            </g>
-            <g id="Group-3" transform="translate(180.000000, 0.000000)">
-                <rect id="Key-Copy-2" stroke="#000000" fill-rule="nonzero" x="0.5" y="0.5" width="55" height="55" rx="14"></rect>
-                <text id="#-3-£" font-family="Input-Italic, Input" font-size="18" font-style="italic" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                    <tspan x="10" y="27">  #</tspan>
-                    <tspan x="49.6077651" y="32.9089661" font-family="Input-Regular, Input"></tspan>
-                    <tspan x="10.4581818" y="49" font-family="Input-Regular, Input">3 </tspan>
-                    <tspan x="34.0269949" y="49" font-family="Input-Regular, Input" fill-opacity="0.5">£</tspan>
-                </text>
-            </g>
-            <g id="Group-4" transform="translate(240.000000, 0.000000)">
-                <rect id="Key-Copy-3" stroke="#000000" fill-rule="nonzero" x="0.5" y="0.5" width="55" height="55" rx="14"></rect>
-                <text id="€-4-$" font-family="Input-Italic, Input" font-size="18" font-style="italic" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                    <tspan x="10" y="27">  €</tspan>
-                    <tspan x="49.6077651" y="32.9089661" font-family="Input-Regular, Input"></tspan>
-                    <tspan x="10.4581818" y="49" font-family="Input-Regular, Input">4 </tspan>
-                    <tspan x="34.0269949" y="49" font-family="Input-Regular, Input" fill-opacity="0.5">$</tspan>
-                </text>
-            </g>
-            <g id="Group-5" transform="translate(300.000000, 0.000000)">
-                <rect id="Key-Copy-4" stroke="#000000" fill-rule="nonzero" x="0.5" y="0.5" width="55" height="55" rx="14"></rect>
-                <text id="%-5-∞" font-family="Input-Italic, Input" font-size="18" font-style="italic" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                    <tspan x="10" y="27">  %</tspan>
-                    <tspan x="49.6077651" y="32.9089661" font-family="Input-Regular, Input"></tspan>
-                    <tspan x="10.4581818" y="49" font-family="Input-Regular, Input">5 </tspan>
-                    <tspan x="34.0269949" y="49" font-family="Input-Regular, Input" fill-opacity="0.5">∞</tspan>
-                </text>
-            </g>
-            <g id="Group-6" transform="translate(360.000000, 0.000000)">
-                <rect id="Key-Copy-5" stroke="#000000" fill-rule="nonzero" x="0.5" y="0.5" width="55" height="55" rx="14"></rect>
-                <text id="&amp;-6-§" font-family="Input-Italic, Input" font-size="18" font-style="italic" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                    <tspan x="10" y="27">  &amp;</tspan>
-                    <tspan x="49.6077651" y="32.9089661" font-family="Input-Regular, Input"></tspan>
-                    <tspan x="10.4581818" y="49" font-family="Input-Regular, Input">6 </tspan>
-                    <tspan x="34.0269949" y="49" font-family="Input-Regular, Input" fill-opacity="0.5">§</tspan>
-                </text>
-            </g>
-            <g id="Group-7" transform="translate(420.000000, 0.000000)">
-                <rect id="Key-Copy-6" stroke="#000000" fill-rule="nonzero" x="0.5" y="0.5" width="55" height="55" rx="14"></rect>
-                <text id="/-7-|" font-family="Input-Italic, Input" font-size="18" font-style="italic" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                    <tspan x="10" y="27">  /</tspan>
-                    <tspan x="49.6077651" y="32.9089661" font-family="Input-Regular, Input"></tspan>
-                    <tspan x="10.4581818" y="49" font-family="Input-Regular, Input">7 </tspan>
-                    <tspan x="34.0269949" y="49" font-family="Input-Regular, Input" fill-opacity="0.5">|</tspan>
-                </text>
-            </g>
-            <g id="Group-8" transform="translate(480.000000, 0.000000)">
-                <rect id="Key-Copy-7" stroke="#000000" fill-rule="nonzero" x="0.5" y="0.5" width="55" height="55" rx="14"></rect>
-                <text id="(-8-[" font-family="Input-Italic, Input" font-size="18" font-style="italic" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                    <tspan x="10" y="27">  (</tspan>
-                    <tspan x="49.6077651" y="32.9089661" font-family="Input-Regular, Input"></tspan>
-                    <tspan x="10.4581818" y="49" font-family="Input-Regular, Input">8 </tspan>
-                    <tspan x="34.0269949" y="49" font-family="Input-Regular, Input" fill-opacity="0.5">[</tspan>
-                </text>
-            </g>
-            <g id="Group-9" transform="translate(540.000000, 0.000000)">
-                <rect id="Key-Copy-8" stroke="#000000" fill-rule="nonzero" x="0.5" y="0.5" width="55" height="55" rx="14"></rect>
-                <text id=")-9-]" font-family="Input-Italic, Input" font-size="18" font-style="italic" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                    <tspan x="10" y="27">  )</tspan>
-                    <tspan x="49.6077651" y="32.9089661" font-family="Input-Regular, Input"></tspan>
-                    <tspan x="10.4581818" y="49" font-family="Input-Regular, Input">9 </tspan>
-                    <tspan x="34.0269949" y="49" font-family="Input-Regular, Input" fill-opacity="0.5">]</tspan>
-                </text>
-            </g>
-            <g id="Group-10" transform="translate(600.000000, 0.000000)">
-                <rect id="Key-Copy-9" stroke="#000000" fill-rule="nonzero" x="0.5" y="0.5" width="55" height="55" rx="14"></rect>
-                <text id="=-0-≈" font-family="Input-Italic, Input" font-size="18" font-style="italic" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                    <tspan x="10" y="27">  =</tspan>
-                    <tspan x="49.6077651" y="32.9089661" font-family="Input-Regular, Input"></tspan>
-                    <tspan x="10.4581818" y="49" font-family="Input-Regular, Input">0 </tspan>
-                    <tspan x="34.0269949" y="49" font-family="Input-Regular, Input" fill-opacity="0.5">≈</tspan>
-                </text>
-            </g>
-            <g id="Group-11" transform="translate(660.000000, 0.000000)">
-                <rect id="Key-Copy-10" stroke="#000000" fill-rule="nonzero" x="0.5" y="0.5" width="55" height="55" rx="14"></rect>
-                <text id="?-+" font-family="Input-Italic, Input" font-size="18" font-style="italic" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                    <tspan x="10" y="27">  ?</tspan>
-                    <tspan x="49.6077651" y="32.9089661" font-family="Input-Regular, Input"></tspan>
-                    <tspan x="10.4581818" y="49" font-family="Input-Regular, Input">+ </tspan>
-                </text>
-            </g>
-            <g id="Group-12" transform="translate(720.000000, 0.000000)">
-                <rect id="Key-Copy-11" stroke="#000000" fill-rule="nonzero" x="0.5" y="0.5" width="55" height="55" rx="14"></rect>
-                <text id="`-´" font-family="Input-Italic, Input" font-size="18" font-style="italic" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                    <tspan x="10" y="27">  `</tspan>
-                    <tspan x="49.6077651" y="32.9089661" font-family="Input-Regular, Input"></tspan>
-                    <tspan x="10.4581818" y="49" font-family="Input-Regular, Input">´ </tspan>
-                </text>
-            </g>
-            <g id="Group-13" transform="translate(780.000000, 0.000000)">
-                <rect id="Key-Copy-12" stroke="#000000" fill-opacity="0.25" fill="#D8D8D8" fill-rule="nonzero" x="0.5" y="0.5" width="115" height="55" rx="14"></rect>
-                <text id="←-Bsp" font-family="Input-Italic, Input" font-size="18" font-style="italic" font-weight="normal" line-spacing="22" letter-spacing="0.3298611" fill="#000000">
-                    <tspan x="10" y="27">       </tspan>
-                    <tspan x="92.9490277" y="27" font-family="Input-Regular, Input">←</tspan>
-                    <tspan x="10.4581818" y="49" font-family="Input-Regular, Input">Bsp </tspan>
-                </text>
-            </g>
-        </g>
-    </g>
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300">
+	<title>layout</title>
+	<style>
+		tspan { white-space:pre } 
+		.s0 { fill-opacity: .25;fill: #d8d8d8;stroke: #000000;stroke-linejoin: round } 
+		.t1 { font-size: 18px;line-height: 22px;fill: #000000;font-family: "Input" } 
+		.s2 { fill: none;stroke: #000000;stroke-linejoin: round } 
+		.t3 { font-size: 18px;line-height: 22px;fill: #000000;font-style: italic;font-family: "Input" } 
+		.t4 { font-size: 24px;line-height: 22px;fill: #000000;font-family: "Hiragino Sans" } 
+		.t5 { font-size: 18px;line-height: 22px;fill: #000000;font-family: "Monaco" } 
+	</style>
+	<g id="Page 1">
+		<g id="Colemak-SE">
+			<g id="Group Copy 41">
+				<path id="Key" fill-rule="evenodd" class="s0" d="m106 242h28c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-28c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+			</g>
+			<g id="Group Copy 43">
+				<path id="Key" fill-rule="evenodd" class="s0" d="m706 242h28c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-28c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+				<text id="Cmd" style="transform: matrix(1,0,0,1,702,266)" >
+					<tspan x="0" y="22" class="t1" dx="0 0 0 0" >Cmd
+</tspan>
+				</text>
+				<text id="Cmd" style="transform: matrix(1,0,0,1,102,266)" >
+					<tspan x="0" y="22" class="t1" dx="0 0 0 0" >Cmd
+</tspan>
+				</text>
+			</g>
+			<g id="Group Copy 45">
+				<path id="Key" fill-rule="evenodd" class="s0" d="m616 242h58c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-58c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+				<text id="Alt" style="transform: matrix(1,0,0,1,610,266)" >
+					<tspan x="0" y="22" class="t1" dx="0 0 0 0" >Alt
+</tspan>
+				</text>
+			</g>
+			<g id="Group Copy 46">
+				<path id="Key" fill-rule="evenodd" class="s0" d="m166 242h58c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-58c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+				<text id="Alt" style="transform: matrix(1,0,0,1,161,266)" >
+					<tspan x="0" y="22" class="t1" dx="0 0 0 0" >Alt
+</tspan>
+				</text>
+			</g>
+			<g id="Group Copy 47">
+				<path id="Key" fill-rule="evenodd" class="s0" d="m256 242h328c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-328c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+				<text id="Spacebar" style="transform: matrix(1,0,0,1,252,251.6)" >
+					<tspan x="0" y="35.7" class="t1" dx="0 0 0 0 0 0 0 0 0" >Spacebar
+</tspan>
+				</text>
+			</g>
+			<g id="Group Copy 44">
+				<path id="Key" fill-rule="evenodd" class="s0" d="m766 242h28c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-28c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+			</g>
+			<g id="Group Copy 42">
+				<path id="Key" fill-rule="evenodd" class="s0" d="m16 242h58c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-58c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+				<text id="Ctrl" style="transform: matrix(1,0,0,1,12,266)" >
+					<tspan x="0" y="22" class="t1" dx="0 0 0 0 0" >Ctrl
+</tspan>
+				</text>
+			</g>
+			<g id="Group Copy 48">
+				<path id="Key" fill-rule="evenodd" class="s0" d="m826 242h58c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-58c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+				<text id="Ctrl" style="transform: matrix(1,0,0,1,822,266)" >
+					<tspan x="0" y="22" class="t1" dx="0 0 0 0 0" >Ctrl
+</tspan>
+				</text>
+			</g>
+			<g id="BOT ROW">
+				<g id="Group Copy 28">
+					<path id="Key" fill-rule="evenodd" class="s2" d="m151 182h28c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-28c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+					<text id="Z" style="transform: matrix(1,0,0,1,147,206)" >
+						<tspan x="0" y="22" class="t1" dx="0 0" >Z
+</tspan>
+					</text>
+				</g>
+				<g id="Group Copy 30">
+					<path id="Key" fill-rule="evenodd" class="s2" d="m211 182h28c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-28c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+					<text id="X" style="transform: matrix(1,0,0,1,207,206)" >
+						<tspan x="0" y="22" class="t1" dx="0 0" >X
+</tspan>
+					</text>
+				</g>
+				<g id="Group Copy 31">
+					<path id="Key" fill-rule="evenodd" class="s2" d="m271 182h28c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-28c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+					<text id="C" style="transform: matrix(1,0,0,1,267,206)" >
+						<tspan x="0" y="22" class="t1" dx="0 0" >C
+</tspan>
+					</text>
+				</g>
+				<g id="Group Copy 32">
+					<path id="Key" fill-rule="evenodd" class="s2" d="m331 182h28c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-28c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+					<text id="V" style="transform: matrix(1,0,0,1,327,206)" >
+						<tspan x="0" y="22" class="t1" dx="0 0" >V
+</tspan>
+					</text>
+				</g>
+				<g id="Group Copy 33">
+					<path id="Key" fill-rule="evenodd" class="s2" d="m391 182h28c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-28c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+					<text id="B" style="transform: matrix(1,0,0,1,387,206)" >
+						<tspan x="0" y="22" class="t1" dx="0 0" >B
+</tspan>
+					</text>
+				</g>
+				<g id="Group Copy 34">
+					<path id="Key" fill-rule="evenodd" class="s2" d="m451 182h28c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-28c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+					<text id="K" style="transform: matrix(1,0,0,1,447,206)" >
+						<tspan x="0" y="22" class="t1" dx="0 0" >K
+</tspan>
+					</text>
+				</g>
+				<g id="Group Copy 35">
+					<path id="Key" fill-rule="evenodd" class="s2" d="m511 182h28c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-28c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+					<text id="M" style="transform: matrix(1,0,0,1,507,206)" >
+						<tspan x="0" y="22" class="t1" dx="0 0" >M
+</tspan>
+					</text>
+				</g>
+				<g id="Group Copy 36">
+					<path id="Key" fill-rule="evenodd" class="s2" d="m571 182h28c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-28c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+					<text id="; ," style="transform: matrix(1,0,0,1,567,206)" >
+						<tspan x=".3" y="0" class="t1" dx="0 0" >  </tspan><tspan  y="0" class="t3" dx="0" >;</tspan><tspan  y="0" class="t1" dx="0" >
+</tspan>
+						<tspan x="0" y="22" class="t1" dx="0 0" >,
+</tspan>
+					</text>
+				</g>
+				<g id="Group Copy 37">
+					<path id="Key" fill-rule="evenodd" class="s2" d="m631 182h28c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-28c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+					<text id=": ." style="transform: matrix(1,0,0,1,627,206)" >
+						<tspan x=".3" y="0" class="t1" dx="0 0" >  </tspan><tspan  y="0" class="t3" dx="0" >:</tspan><tspan  y="0" class="t1" dx="0" >
+</tspan>
+						<tspan x="0" y="22" class="t1" dx="0 0" >.
+</tspan>
+					</text>
+				</g>
+				<g id="Group Copy 38">
+					<path id="Key" fill-rule="evenodd" class="s2" d="m691 182h28c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-28c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+					<text id="_ -" style="transform: matrix(1,0,0,1,687,206)" >
+						<tspan x=".3" y="0" class="t1" dx="0 0" >  </tspan><tspan  y="0" class="t3" dx="0" >_</tspan><tspan  y="0" class="t1" dx="0" >
+</tspan>
+						<tspan x="0" y="22" class="t1" dx="0 0" >-
+</tspan>
+					</text>
+				</g>
+				<g id="Group Copy 39">
+					<path id="Key" fill-rule="evenodd" class="s0" d="m751 182h133c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-133c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+					<text id="Shift" style="transform: matrix(1,0,0,1,747,191.6)" >
+						<tspan x="0" y="35.7" class="t1" dx="0 0 0 0 0 0" >Shift
+</tspan>
+					</text>
+				</g>
+				<g id="Group Copy 29">
+					<path id="Key" fill-rule="evenodd" class="s2" d="m91 182h28c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-28c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+					<text id="  &gt; &lt; |" style="transform: matrix(1,0,0,1,87,206)" >
+						<tspan x=".3" y="0" class="t1" dx="0 0" >  </tspan><tspan  y="0" class="t3" dx="0" >&gt;</tspan><tspan  y="0" class="t1" dx="0" >
+</tspan>
+						<tspan x="0" y="22" class="t1" dx="0" >&lt;</tspan><tspan  y="22" class="t1" dx="0" > </tspan><tspan  y="22" class="t1" dx="0" >|</tspan><tspan  y="22" class="t1" dx="0" >
+</tspan>
+					</text>
+				</g>
+				<g id="Group Copy 40">
+					<path id="Key" fill-rule="evenodd" class="s0" d="m16 182h43c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-43c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+					<text id="Sft" style="transform: matrix(1,0,0,1,10,206)" >
+						<tspan x="0" y="22" class="t1" dx="0 0 0 0" >Sft
+</tspan>
+					</text>
+				</g>
+			</g>
+			<g id="HOME ROW">
+				<g id="Group Copy 14">
+					<path id="Key" fill-rule="evenodd" class="s2" d="m121 122h28c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-28c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+					<text id="A" style="transform: matrix(1,0,0,1,117,146)" >
+						<tspan x="0" y="22" class="t1" dx="0 0" >A
+</tspan>
+					</text>
+				</g>
+				<g id="Group Copy 25">
+					<path id="Key" fill-rule="evenodd" class="s0" d="m16 122h73c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-73c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+					<text id="Caps" style="transform: matrix(1,0,0,1,10,132.6)" >
+						<tspan x="0" y="35.7" class="t1" dx="0" >C</tspan><tspan  y="35.7" class="t1" dx="0 0 0 0" >aps
+</tspan>
+					</text>
+				</g>
+				<g id="Group Copy 15">
+					<path id="Key" fill-rule="evenodd" class="s2" d="m181 122h28c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-28c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+					<text id="R" style="transform: matrix(1,0,0,1,177,146)" >
+						<tspan x="0" y="22" class="t1" dx="0 0" >R
+</tspan>
+					</text>
+				</g>
+				<g id="Group Copy 16">
+					<path id="Key" fill-rule="evenodd" class="s2" d="m241 122h28c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-28c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+					<text id="S" style="transform: matrix(1,0,0,1,237,146)" >
+						<tspan x="0" y="22" class="t1" dx="0 0" >S
+</tspan>
+					</text>
+				</g>
+				<g id="Group Copy 17">
+					<path id="Key" fill-rule="evenodd" class="s2" d="m301 122h28c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-28c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+					<text id="T" style="transform: matrix(1,0,0,1,297,146)" >
+						<tspan x="0" y="22" class="t1" dx="0 0" >T
+</tspan>
+					</text>
+				</g>
+				<g id="Group Copy 18">
+					<path id="Key" fill-rule="evenodd" class="s2" d="m361 122h28c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-28c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+					<text id="D" style="transform: matrix(1,0,0,1,357,146)" >
+						<tspan x="0" y="22" class="t1" dx="0 0" >D
+</tspan>
+					</text>
+				</g>
+				<g id="Group Copy 19">
+					<path id="Key" fill-rule="evenodd" class="s2" d="m421 122h28c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-28c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+					<text id="H" style="transform: matrix(1,0,0,1,417,146)" >
+						<tspan x="0" y="22" class="t1" dx="0 0" >H
+</tspan>
+					</text>
+				</g>
+				<g id="Group Copy 20">
+					<path id="Key" fill-rule="evenodd" class="s2" d="m481 122h28c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-28c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+					<text id="N" style="transform: matrix(1,0,0,1,477,146)" >
+						<tspan x="0" y="22" class="t1" dx="0 0" >N
+</tspan>
+					</text>
+				</g>
+				<g id="Group Copy 21">
+					<path id="Key" fill-rule="evenodd" class="s2" d="m541 122h28c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-28c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+					<text id="E" style="transform: matrix(1,0,0,1,537,146)" >
+						<tspan x="0" y="22" class="t1" dx="0 0" >E
+</tspan>
+					</text>
+				</g>
+				<g id="Group Copy 22">
+					<path id="Key" fill-rule="evenodd" class="s2" d="m601 122h28c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-28c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+					<text id="I" style="transform: matrix(1,0,0,1,597,146)" >
+						<tspan x="0" y="22" class="t1" dx="0 0" >I
+</tspan>
+					</text>
+				</g>
+				<g id="Group Copy 23">
+					<path id="Key" fill-rule="evenodd" class="s2" d="m661 122h28c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-28c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+					<text id="O" style="transform: matrix(1,0,0,1,657,146)" >
+						<tspan x="0" y="22" class="t1" dx="0 0" >O
+</tspan>
+					</text>
+				</g>
+				<g id="Group Copy 24">
+					<path id="Key" fill-rule="evenodd" class="s2" d="m721 122h28c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-28c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+					<text id="Ä" style="transform: matrix(1,0,0,1,717,146)" >
+						<tspan x="0" y="22" class="t1" dx="0 0" >Ä
+</tspan>
+					</text>
+				</g>
+				<g id="Group Copy 26">
+					<path id="Key" fill-rule="evenodd" class="s2" d="m781 122h28c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-28c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+					<text id="* ‘" style="transform: matrix(1,0,0,1,777,146)" >
+						<tspan x=".3" y="0" class="t1" dx="0 0" >  </tspan><tspan  y="0" class="t3" dx="0" >*</tspan><tspan  y="0" class="t1" dx="0" >
+</tspan>
+						<tspan x="0" y="22" class="t1" dx="0 0" >‘
+</tspan>
+					</text>
+				</g>
+				<g id="Group Copy 27">
+					<path id="Key" fill-rule="evenodd" class="s0" d="m841 62h43c7.7 0 14 6.3 14 14v88c0 7.7-6.3 14-14 14h-43c-7.7 0-14-6.3-14-14v-88c0-7.7 6.3-14 14-14z"/>
+					<text id="Cr" style="transform: matrix(1,0,0,1,837,146)" >
+						<tspan x=".3" y="0" class="t1" dx="0 0" > 
+</tspan>
+						<tspan x="0" y="22" class="t1" dx="0 0 0" >Cr
+</tspan>
+					</text>
+					<text id="⏎" style="transform: matrix(1,0,0,1,866,94)" >
+						<tspan x="0" y="0" class="t4" dx="0 0" >⏎
+</tspan>
+					</text>
+				</g>
+			</g>
+			<g id="TOP ROW">
+				<g id="Group Copy">
+					<path id="Key" fill-rule="evenodd" class="s2" d="m106 62h28c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-28c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+					<text id="Q" style="transform: matrix(1,0,0,1,102,86)" >
+						<tspan x="0" y="22" class="t1" dx="0 0" >Q
+</tspan>
+					</text>
+				</g>
+				<g id="Group Copy 13">
+					<path id="Key" fill-rule="evenodd" class="s0" d="m16 62h58c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-58c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+					<text id="Tab" style="transform: matrix(1,0,0,1,10,72.6)" >
+						<tspan x="0" y="35.7" class="t1" dx="0" >T</tspan><tspan  y="35.7" class="t1" dx="0 0 0" >ab
+</tspan>
+					</text>
+				</g>
+				<g id="Group Copy 2">
+					<path id="Key" fill-rule="evenodd" class="s2" d="m166 62h28c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-28c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+					<text id="W" style="transform: matrix(1,0,0,1,162,86)" >
+						<tspan x="0" y="22" class="t1" dx="0 0" >W
+</tspan>
+					</text>
+				</g>
+				<g id="Group Copy 3">
+					<path id="Key" fill-rule="evenodd" class="s2" d="m226 62h28c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-28c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+					<text id="F" style="transform: matrix(1,0,0,1,222,86)" >
+						<tspan x="0" y="22" class="t1" dx="0 0" >F
+</tspan>
+					</text>
+				</g>
+				<g id="Group Copy 4">
+					<path id="Key" fill-rule="evenodd" class="s2" d="m286 62h28c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-28c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+					<text id="P" style="transform: matrix(1,0,0,1,282,86)" >
+						<tspan x="0" y="22" class="t1" dx="0 0" >P
+</tspan>
+					</text>
+				</g>
+				<g id="Group Copy 5">
+					<path id="Key" fill-rule="evenodd" class="s2" d="m346 62h28c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-28c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+					<text id="G" style="transform: matrix(1,0,0,1,342,86)" >
+						<tspan x="0" y="22" class="t1" dx="0 0" >G
+</tspan>
+					</text>
+				</g>
+				<g id="Group Copy 6">
+					<path id="Key" fill-rule="evenodd" class="s2" d="m406 62h28c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-28c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+					<text id="J" style="transform: matrix(1,0,0,1,402,86)" >
+						<tspan x="0" y="22" class="t1" dx="0 0" >J
+</tspan>
+					</text>
+				</g>
+				<g id="Group Copy 7">
+					<path id="Key" fill-rule="evenodd" class="s2" d="m466 62h28c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-28c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+					<text id="L" style="transform: matrix(1,0,0,1,462,86)" >
+						<tspan x="0" y="22" class="t1" dx="0 0" >L
+</tspan>
+					</text>
+				</g>
+				<g id="Group Copy 8">
+					<path id="Key" fill-rule="evenodd" class="s2" d="m526 62h28c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-28c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+					<text id="U" style="transform: matrix(1,0,0,1,522,86)" >
+						<tspan x="0" y="22" class="t1" dx="0 0" >U
+</tspan>
+					</text>
+				</g>
+				<g id="Group Copy 9">
+					<path id="Key" fill-rule="evenodd" class="s2" d="m586 62h28c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-28c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+					<text id="Y" style="transform: matrix(1,0,0,1,582,86)" >
+						<tspan x="0" y="22" class="t1" dx="0 0" >Y
+</tspan>
+					</text>
+				</g>
+				<g id="Group Copy 10">
+					<path id="Key" fill-rule="evenodd" class="s2" d="m646 62h28c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-28c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+					<text id="Ö" style="transform: matrix(1,0,0,1,642,86)" >
+						<tspan x="0" y="22" class="t1" dx="0 0" >Ö
+</tspan>
+					</text>
+				</g>
+				<g id="Group Copy 11">
+					<path id="Key" fill-rule="evenodd" class="s2" d="m706 62h28c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-28c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+					<text id="Å" style="transform: matrix(1,0,0,1,702,86)" >
+						<tspan x="0" y="22" class="t1" dx="0 0" >Å
+</tspan>
+					</text>
+				</g>
+				<g id="Group Copy 12">
+					<path id="Key" fill-rule="evenodd" class="s2" d="m766 62h28c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-28c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+					<text id="^ ¨ ~" style="transform: matrix(1,0,0,1,762,86)" >
+						<tspan x=".3" y="0" class="t1" dx="0 0" >  </tspan><tspan  y="0" class="t3" dx="0" >^</tspan><tspan  y="0" class="t1" dx="0" >
+</tspan>
+						<tspan x="0" y="22" class="t1" dx="0 0" >¨ </tspan><tspan  y="22" class="t1" dx="0 0" >~
+</tspan>
+					</text>
+				</g>
+			</g>
+			<g id="NR ROW">
+				<g id="Group">
+					<path id="Key" fill-rule="evenodd" class="s2" d="m76 2h28c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-28c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+					<text id="! 1 ‽" style="transform: matrix(1,0,0,1,72,24)" >
+						<tspan x=".3" y="0" class="t3" dx="0 0 0" >  !</tspan><tspan  y="0" class="t1" dx="0" >
+</tspan>
+						<tspan x="0" y="22" class="t1" dx="0 0" >1 </tspan><tspan  y="22" class="t5" dx="0 0" >‽
+</tspan>
+					</text>
+				</g>
+				<g id="Group 14">
+					<path id="Key" fill-rule="evenodd" class="s2" d="m16 2h28c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-28c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+					<text id="° § ¶" style="transform: matrix(1,0,0,1,12,26)" >
+						<tspan x=".3" y="0" class="t3" dx="0 0 0" >  °</tspan><tspan  y="0" class="t1" dx="0" >
+</tspan>
+						<tspan x="0" y="22" class="t1" dx="0 0" >§ </tspan><tspan  y="22" class="t1" dx="0 0" >¶
+</tspan>
+					</text>
+				</g>
+				<g id="Group 2">
+					<path id="Key Copy" fill-rule="evenodd" class="s2" d="m136 2h28c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-28c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+					<text id="“ 2 @" style="transform: matrix(1,0,0,1,132,26)" >
+						<tspan x=".3" y="0" class="t3" dx="0 0 0" >  “</tspan><tspan  y="0" class="t1" dx="0" >
+</tspan>
+						<tspan x="0" y="22" class="t1" dx="0 0" >2 </tspan><tspan  y="22" class="t1" dx="0 0" >@
+</tspan>
+					</text>
+				</g>
+				<g id="Group 3">
+					<path id="Key Copy 2" fill-rule="evenodd" class="s2" d="m196 2h28c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-28c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+					<text id="# 3 £" style="transform: matrix(1,0,0,1,192,26)" >
+						<tspan x=".3" y="0" class="t3" dx="0 0 0" >  #</tspan><tspan  y="0" class="t1" dx="0" >
+</tspan>
+						<tspan x="0" y="22" class="t1" dx="0 0" >3 </tspan><tspan  y="22" class="t1" dx="0 0" >£
+</tspan>
+					</text>
+				</g>
+				<g id="Group 4">
+					<path id="Key Copy 3" fill-rule="evenodd" class="s2" d="m256 2h28c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-28c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+					<text id="€ 4 $" style="transform: matrix(1,0,0,1,252,26)" >
+						<tspan x=".3" y="0" class="t3" dx="0 0 0" >  €</tspan><tspan  y="0" class="t1" dx="0" >
+</tspan>
+						<tspan x="0" y="22" class="t1" dx="0 0" >4 </tspan><tspan  y="22" class="t1" dx="0 0" >$
+</tspan>
+					</text>
+				</g>
+				<g id="Group 5">
+					<path id="Key Copy 4" fill-rule="evenodd" class="s2" d="m316 2h28c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-28c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+					<text id="  % 5" style="transform: matrix(1,0,0,1,312,26)" >
+						<tspan x=".3" y="0" class="t3" dx="0 0 0" >  %</tspan><tspan  y="0" class="t1" dx="0" >
+</tspan>
+						<tspan x="0" y="22" class="t1" dx="0" >5</tspan><tspan  y="22" class="t1" dx="0" >
+</tspan>
+					</text>
+					<text id="Text layer 260" style="transform: matrix(1,0,0,1,-300,218)" >
+					</text>
+				</g>
+				<g id="Group 6">
+					<path id="Key Copy 5" fill-rule="evenodd" class="s2" d="m376 2h28c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-28c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+					<text id="  &amp; 6" style="transform: matrix(1,0,0,1,372,25)" >
+						<tspan x=".3" y="0" class="t3" dx="0 0 0" >  &amp;</tspan><tspan  y="0" class="t1" dx="0" >
+</tspan>
+						<tspan x="0" y="22" class="t1" dx="0" >6</tspan><tspan  y="22" class="t1" dx="0" >
+</tspan>
+					</text>
+				</g>
+				<g id="Group 7">
+					<path id="Key Copy 6" fill-rule="evenodd" class="s2" d="m436 2h28c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-28c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+					<text id="  / 7 {" style="transform: matrix(1,0,0,1,431,26)" >
+						<tspan x=".3" y="0" class="t3" dx="0 0 0" >  /</tspan><tspan  y="0" class="t1" dx="0" >
+</tspan>
+						<tspan x="0" y="22" class="t1" dx="0 0" >7 </tspan><tspan  y="22" class="t1" dx="0" >{</tspan><tspan  y="22" class="t1" dx="0" >
+</tspan>
+					</text>
+				</g>
+				<g id="Group 8">
+					<path id="Key Copy 7" fill-rule="evenodd" class="s2" d="m496 2h28c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-28c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+					<text id="( 8 [" style="transform: matrix(1,0,0,1,492,26)" >
+						<tspan x=".3" y="0" class="t3" dx="0 0 0" >  (</tspan><tspan  y="0" class="t1" dx="0" >
+</tspan>
+						<tspan x="0" y="22" class="t1" dx="0 0" >8 </tspan><tspan  y="22" class="t1" dx="0 0" >[
+</tspan>
+					</text>
+				</g>
+				<g id="Group 9">
+					<path id="Key Copy 8" fill-rule="evenodd" class="s2" d="m556 2h28c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-28c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+					<text id=") 9 ]" style="transform: matrix(1,0,0,1,552,26)" >
+						<tspan x=".3" y="0" class="t3" dx="0 0 0" >  )</tspan><tspan  y="0" class="t1" dx="0" >
+</tspan>
+						<tspan x="0" y="22" class="t1" dx="0 0" >9 </tspan><tspan  y="22" class="t1" dx="0 0" >]
+</tspan>
+					</text>
+				</g>
+				<g id="Group 10">
+					<path id="Key Copy 9" fill-rule="evenodd" class="s2" d="m616 2h28c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-28c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+					<text id="= 0 }" style="transform: matrix(1,0,0,1,612,26)" >
+						<tspan x=".3" y="0" class="t3" dx="0 0 0" >  =</tspan><tspan  y="0" class="t1" dx="0" >
+</tspan>
+						<tspan x="0" y="22" class="t1" dx="0 0" >0 </tspan><tspan  y="22" class="t1" dx="0" >}</tspan><tspan  y="22" class="t1" dx="0" >
+</tspan>
+					</text>
+				</g>
+				<g id="Group 11">
+					<path id="Key Copy 10" fill-rule="evenodd" class="s2" d="m676 2h28c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-28c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+					<text id="  ? + \ " style="transform: matrix(1,0,0,1,672,26)" >
+						<tspan x=".3" y="0" class="t3" dx="0 0 0" >  ?</tspan><tspan  y="0" class="t1" dx="0" >
+</tspan>
+						<tspan x="0" y="22" class="t1" dx="0" >+</tspan><tspan  y="22" class="t1" dx="0" > </tspan><tspan  y="22" class="t1" dx="0" >\</tspan><tspan  y="22" class="t1" dx="0 0" > 
+</tspan>
+					</text>
+				</g>
+				<g id="Group 12">
+					<path id="Key Copy 11" fill-rule="evenodd" class="s2" d="m736 2h28c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-28c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+					<text id="` ´" style="transform: matrix(1,0,0,1,732,26)" >
+						<tspan x=".3" y="0" class="t3" dx="0 0 0" >  `</tspan><tspan  y="0" class="t1" dx="0" >
+</tspan>
+						<tspan x="0" y="22" class="t1" dx="0 0 0" >´ 
+</tspan>
+					</text>
+				</g>
+				<g id="Group 13">
+					<path id="Key Copy 12" fill-rule="evenodd" class="s0" d="m796 2h88c7.7 0 14 6.3 14 14v28c0 7.7-6.3 14-14 14h-88c-7.7 0-14-6.3-14-14v-28c0-7.7 6.3-14 14-14z"/>
+					<text id="← Bsp" style="transform: matrix(1,0,0,1,792,26)" >
+						<tspan x=".3" y="0" class="t3" dx="0 0 0 0 0 0 0" >       </tspan><tspan  y="0" class="t1" dx="0" >←</tspan><tspan  y="0" class="t1" dx="0" >
+</tspan>
+						<tspan x="0" y="22" class="t1" dx="0 0 0 0 0" >Bsp 
+</tspan>
+					</text>
+				</g>
+			</g>
+		</g>
+	</g>
 </svg>
